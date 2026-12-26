@@ -1,4 +1,4 @@
-## Kostiantyn Holtsev
+## [Kostiantyn Holtsev](https://holtsevkostia.github.io/)
 
 I research what people need from digital products, check whether a solution is worth it, and build it.
 
